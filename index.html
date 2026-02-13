@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Test</title>
+</head>
+<body>
+
+<script>
+
+ // Q1
+ let country = ["Pakistan","Newzeland","SouthAfrica","Bangaladash","America"];
+ document.write(country + "<br><br>");
+
+ // Q2
+ let number = [10,20,30,40];
+ document.write("First element: " + number[0] + "<br>");
+ document.write("Last element: " + number[number.length -1] + "<br><br>");
+
+ // Q3
+ let fruits = ["Mango","Banana","Apple"];
+ fruits.push("Orange");
+ document.write("Fruits: " + fruits + "<br><br>");
+
+ // Q4
+ let students = ["Ashraf ali","Abdullah khan","Arsaln malik","Salman memon"];
+ students.pop();
+ students.splice(1,1);
+ document.write("Updated students: " + students);
+ //Q5
+ let cities = ["karachi","Lahore","Islamabad"];
+ cities.unshift("Peshawar");
+ document.write("Updateas cities" + cities + "<br><br>");
+ //Q6
+ let numbers = [20, 75, 40, 90, 55];
+for (let i = 0; i < numbers.length; i++) {
+    if (numbers[i] > 50) {
+        document.write(numbers[i] + "<br>");
+    }
+}
+//Q7
+let Number = [5, 15, 25];
+let newNumbers = [];
+
+for (let i = 0; i < numbers.length; i++) {
+    newNumbers.push(numbers[i] + 10);
+}
+
+document.write("New Array: " + newNumbers);
+</script>
+</body>
+</html>
